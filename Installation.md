@@ -1,4 +1,4 @@
-##### __➲ Installation Instructions:__
+###### __➲ Installation Instructions:__
 
 - Download dtlTraders(Plus).jar and place it into your plugins folder. Since the recreation version "5.0.0" you need to delete the dtltraders folder! (shops created with older versions are automatic converted!)
 - Download [Citizens](https://dev.bukkit.org/projects/citizens) (Citizens2) and place that into your plugins folder as well.
